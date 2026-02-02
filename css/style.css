@@ -1,0 +1,159 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 1.8rem;
+  background: linear-gradient(135deg, #ffd1dc, #ffe6f0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.screen {
+  display: none;
+  width: 100%;
+}
+
+.screen.active {
+  display: block;
+}
+
+.card {
+  background: rgba(255,255,255,0.7);
+  padding: 40px;
+  border-radius: 25px;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+h1 {
+  color: #ff6f91;
+}
+
+p {
+  color: #555;
+  font-size: 1.3rem;
+}
+
+button {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 1.8rem;
+  margin: 10px;
+}
+
+.yes {
+  background: #ff8fab;
+  color: white;
+}
+
+.no {
+  background: #ccc;
+}
+
+.back {
+  background: transparent;
+  border: 1px solid #ff8fab;
+  color: #ff8fab;
+}
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.gift {
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.gift img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+
+
+#photos .gift {
+  background: white;
+  padding: 12px 12px 40px;
+  border-radius: 18px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  position: relative;
+  transition: transform 0.35s ease;
+}
+
+
+#photos .gift::after {
+  content: "♡";
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.5rem;
+  color: #ff8fab;
+}
+
+#photos .gift:hover img {
+  transform: scale(1.08);
+}
+
+.gift:hover {
+  transform: scale(1.05);
+}
+
+
+#photos .gift:nth-child(1) {
+  transform: rotate(-2.5deg);
+}
+
+#photos .gift:nth-child(2) {
+  transform: rotate(1.8deg);
+}
+
+#photos .gift:nth-child(3) {
+  transform: rotate(-1.2deg);
+}
+
+#photos .gift:hover {
+  transform: scale(1.05) rotate(0deg);
+  z-index: 5;
+}
+
+.caption {
+  display: block;
+  margin-top: 10px;
+  font-size: 1.05rem;
+  color: #666;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.cat {
+  width: 180px;
+  max-width: 70%;
+  border-radius: 20px;
+  margin: 20px auto;
+  display: block;
+}
+
+.soft {
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

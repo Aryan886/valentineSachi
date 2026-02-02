@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Valentine 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js"></script>
+</head>
+<body>
+
+<div class="screen active" id="screen1">
+  <div class="card">
+    <h1>Hey Sachimon 🐱</h1>
+    <p>Life feels softer and happier when you’re around.<br>
+       Will you be my Valentine pookie boogie? 💗</p>
+
+    <button class="yes" onclick="goTo('yesScreen')">Yes 💖</button>
+    <button id="no" class="no" onmouseover="moveNo()" onclick="goTo('noScreen')">No 😒</button>
+  </div>
+</div>
+
+<div class="screen" id="yesScreen">
+  <div class="card">
+    <img class="cat soft" src="assests/yes.gif" alt="happy cat">
+    <h1>Yay!! 😽💖</h1>
+    <p>You just made my day… maybe my whole month 🐾</p>
+    <button class="yes" onclick="goTo('screen2')">Open Gifts 🎁</button>
+    <button class="back" onclick="goBack()">Back</button>
+  </div>
+</div>
+
+<div class="screen" id="screen2">
+  <div class="card">
+    <h1>I have something for you 🎁</h1>
+    <p>Choose a gift</p>
+
+    <div class="gift-grid">
+      <div class="gift" onclick="goTo('letter')">💌<br>A Letter</div>
+      <div class="gift" onclick="goTo('photos')">🖼️<br>Our Memories</div>
+      <div class="gift" onclick="goTo('redeem')">🤍<br>Redeem Card</div>
+      <button class="back" onclick="goBack()">Back </button>
+    </div>
+  </div>
+</div>
+
+
+<div class="screen" id="letter">
+  <div class="card">
+    <img class="cat soft" src="assests/letter.gif" alt="gentle cat">
+    <h1>💌 For You</h1>
+    <p>
+      Somewhere between our talks, laughs,
+      and quiet moments… you became special to me.
+      This is me choosing you, honestly and happily 💗 
+      <br>
+      P.S : I have a longer hand written letter for you...
+    </p>
+    <button class="back" onclick="goBack()">Back</button>
+  </div>
+</div>
+
+
+<div class="screen" id="photos">
+  <div class="card">
+    <h1>🖼️ Our Memories</h1>
+    <p>(We’ll add more memories soon 🐾)</p>
+
+    <div class="gift-grid" style="font-size: 1.3rem;">
+      <div class="gift">
+        <img src="assests/pic1.jpeg" alt="pic1">
+        <span class="caption">Our first gandmasti</span>
+      </div>
+      <div class="gift">
+        <img src="assests/pic2.jpeg" alt="pic2">
+        <span class="caption">Cute cutie pie</span>
+      </div>
+      <div class="gift">
+        <img src="assests/pic3.jpeg" alt="pic3">
+        <span class="caption">My safe place, My favourite</span>
+      </div>
+    </div>
+
+    <button class="back" onclick="goBack()">Back</button>
+  </div>
+</div>
+
+
+<div class="screen" id="noScreen">
+  <div class="card">
+    <img class="cat soft" src="assests/no.gif" alt="sad cat">
+    <h1>Oh 🐱</h1>
+    <p>I’ll pretend I didn’t see that…<br>take your time 💗</p>
+    <button class="yes" onclick="goBack()">Go Back</button>
+  </div>
+</div>
+
+
+<div class="screen" id="redeem">
+  <div class="card">
+    <img class="cat soft" src="assests/redeem.gif" alt="cozy cat">
+    <h1>🤍 Redeem Card</h1>
+    <p>
+      This card entitles you to:<br><br>
+      ♾ Unlimited cuddles<br>
+      ♾ Unlimited kisses<br>
+      ♾ Lifetime validity 😽
+    </p>
+    <button class="back" onclick="goBack()">Back</button>
+  </div>
+</div>
+
+</body>
+</html>
